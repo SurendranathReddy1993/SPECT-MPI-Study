@@ -1,0 +1,3 @@
+Validation: {'analysable': 55, 'AC': 49, 'BMI_AC': 45, 'CT': 54, 'AC_CT': 48, 'RPP': 29}
+Agreement analyses done
+ANALYSIS COMPLETE

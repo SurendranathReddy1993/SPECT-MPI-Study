@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+results/logs/*.log
+# Do not commit source or identifiable data
+initial-Xis.xlsx
+*.xlsx.tmp
