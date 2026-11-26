@@ -60,8 +60,8 @@ results/
 - The broad RPP-available cohort includes non-contemporaneous RPP measurements; this introduces normalization uncertainty and should be acknowledged.
 - Territory omnibus tests are exploratory nominal screens with gated within-screen Holm post hoc tests.
 - Delta-rho inference uses an approximate centered bootstrap and does not assume within-patient label exchangeability.
-- Results require independent statistical and clinical review before publication.
+
 
 ## Data availability
 
-The source workbook is not included in this repository. Place `initial-Xis.xlsx` beside `run_analysis.py` before execution. Ensure that the workbook has been approved for sharing under the applicable data-sharing, ethics, and institutional policies.
+The source workbook is not included in this repository. Place `initial-Xis.xlsx` beside `run_analysis.py` before execution.
